@@ -4,7 +4,7 @@ export const MAX_RATING = 99;
 
 export const ALL_RATING_KEYS = [
     "3pt", "midRange", "insideScoring", "block", "steal",
-    "interiorDefense", "perimeterDefense", "shot_iq", "passing",
+    "interiorDefense", "perimeterDefense", "shotIq", "passing",
     "dribbling", "offensiveRebounding", "defensiveRebounding",
     "defensiveIq", "passIq", "drivingDunk", "standingDunk", "freeThrow", "speed",
     "strength", "vertical", "stamina"
