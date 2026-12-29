@@ -28,4 +28,12 @@ describe("createRng", () => {
             expect(x).toBeLessThanOrEqual(30)
         }
     })
+    it("returns integers that include both ends", () => {
+        const rng = createRng(123);
+        const seen = new Set<number>();
+        for (let i = 0; i < 1000; i++) {
+            seen.add(rng.randInt(1, 3));
+        }
+        expect([...seen].sort()).toEqual([1, 2, 3]);
+    })
 })

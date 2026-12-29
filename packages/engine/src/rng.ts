@@ -3,6 +3,7 @@ export interface Rng {
     weighted<T>(items: readonly T[], weights: readonly number[]): T;
     triangular(low: number, high: number, mode: number): number;
     choice<T>(items: readonly T[]): T;
+    randInt(low: number, high: number): number;
 }
 
 export function createRng(seed: number): Rng {
@@ -17,13 +18,13 @@ export function createRng(seed: number): Rng {
     }
 
     function weighted<T>(items: readonly T[], weights: readonly number[]): T {
-        if (items. length === 0 || items.length != weights.length) {
+        if (items. length === 0 || items.length !== weights.length) {
             throw new Error("Items and weights must match and not be empty");
         }
         let total = 0;
         for (const w of weights) {
             if (!Number.isFinite(w) || w < 0) {
-                throw new Error(`Invalid Weight: ${w}`)
+                throw new Error(`Invalid Weight: ${w}`);
             }
             total += w;
         }
@@ -57,9 +58,13 @@ export function createRng(seed: number): Rng {
 
     function choice<T>(items: readonly T[]): T {
         if (items.length === 0) {
-            throw new Error("Items list must be nonempty")
+            throw new Error("Items list must be nonempty");
         }
         return items[Math.floor(next() * items.length)] as T;
     }
-    return { next, weighted, triangular, choice };
+
+    function randInt(low: number, high: number): number {
+        return low + Math.floor(next() * (high - low + 1));
+    }
+    return { next, weighted, triangular, choice, randInt };
 }
