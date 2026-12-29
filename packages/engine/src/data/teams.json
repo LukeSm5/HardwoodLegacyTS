@@ -1,0 +1,2305 @@
+[
+  {
+    "name": "Drake Union",
+    "city": "Durham",
+    "state": "NC",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Summit Arena"
+  },
+  {
+    "name": "Blue Ridge State",
+    "city": "Chapel Hill",
+    "state": "NC",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Crestwood Fieldhouse"
+  },
+  {
+    "name": "Carolina Pines",
+    "city": "Raleigh",
+    "state": "NC",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Bayview Fieldhouse"
+  },
+  {
+    "name": "Old Dominion Heights",
+    "city": "Charlottesville",
+    "state": "VA",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Summit Hall"
+  },
+  {
+    "name": "Bluegrass A&M",
+    "city": "Louisville",
+    "state": "KY",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Anchor Arena"
+  },
+  {
+    "name": "Palmetto Tech",
+    "city": "Clemson",
+    "state": "SC",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Meridian Pavilion"
+  },
+  {
+    "name": "Seminole Ridge",
+    "city": "Tallahassee",
+    "state": "FL",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Heritage Arena"
+  },
+  {
+    "name": "Miami Coastal",
+    "city": "Coral Gables",
+    "state": "FL",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Ridgeline Fieldhouse"
+  },
+  {
+    "name": "Hokie Valley",
+    "city": "Blacksburg",
+    "state": "VA",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Bayview Center"
+  },
+  {
+    "name": "Demon Deacon Heights",
+    "city": "Winston-Salem",
+    "state": "NC",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Timberline Arena"
+  },
+  {
+    "name": "Yellow Jacket Tech",
+    "city": "Atlanta",
+    "state": "GA",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Anchor Fieldhouse"
+  },
+  {
+    "name": "Panther Steel",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Anchor Pavilion"
+  },
+  {
+    "name": "Orange Grove State",
+    "city": "Syracuse",
+    "state": "NY",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Bayview Pavilion"
+  },
+  {
+    "name": "Eagle Chestnut Hill",
+    "city": "Chestnut Hill",
+    "state": "MA",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Meridian Coliseum"
+  },
+  {
+    "name": "Cardinal Crimson",
+    "city": "Stanford",
+    "state": "CA",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Founders Fieldhouse"
+  },
+  {
+    "name": "Golden Bay Tech",
+    "city": "Berkeley",
+    "state": "CA",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Fieldhouse Coliseum"
+  },
+  {
+    "name": "Mustang Metro",
+    "city": "Dallas",
+    "state": "TX",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Cornerstone Coliseum"
+  },
+  {
+    "name": "Cavalier Heights",
+    "city": "Louisville",
+    "state": "KY",
+    "conference": "Atlantic Crown Conference",
+    "homeArena": "Pioneer Arena"
+  },
+  {
+    "name": "Great Lakes State",
+    "city": "Ann Arbor",
+    "state": "MI",
+    "conference": "Heartland Conference",
+    "homeArena": "Legacy Coliseum"
+  },
+  {
+    "name": "Hoosier Central",
+    "city": "Bloomington",
+    "state": "IN",
+    "conference": "Heartland Conference",
+    "homeArena": "Timberline Coliseum"
+  },
+  {
+    "name": "Badger Valley",
+    "city": "Madison",
+    "state": "WI",
+    "conference": "Heartland Conference",
+    "homeArena": "Heritage Hall"
+  },
+  {
+    "name": "Buckeye Ridge",
+    "city": "Columbus",
+    "state": "OH",
+    "conference": "Heartland Conference",
+    "homeArena": "Homestead Center"
+  },
+  {
+    "name": "Prairie State",
+    "city": "Champaign",
+    "state": "IL",
+    "conference": "Heartland Conference",
+    "homeArena": "Summit Pavilion"
+  },
+  {
+    "name": "Twin Cities Tech",
+    "city": "Minneapolis",
+    "state": "MN",
+    "conference": "Heartland Conference",
+    "homeArena": "Ridgeline Center"
+  },
+  {
+    "name": "Nittany Ridge",
+    "city": "State College",
+    "state": "PA",
+    "conference": "Heartland Conference",
+    "homeArena": "Highland Hall"
+  },
+  {
+    "name": "Corn Husker A&M",
+    "city": "Lincoln",
+    "state": "NE",
+    "conference": "Heartland Conference",
+    "homeArena": "Meridian Fieldhouse"
+  },
+  {
+    "name": "Boilermaker Valley",
+    "city": "West Lafayette",
+    "state": "IN",
+    "conference": "Heartland Conference",
+    "homeArena": "Ridgeline Arena"
+  },
+  {
+    "name": "Spartan Green",
+    "city": "East Lansing",
+    "state": "MI",
+    "conference": "Heartland Conference",
+    "homeArena": "Bayview Coliseum"
+  },
+  {
+    "name": "Wildcat Evanston",
+    "city": "Evanston",
+    "state": "IL",
+    "conference": "Heartland Conference",
+    "homeArena": "Crestwood Pavilion"
+  },
+  {
+    "name": "Hawkeye Fields",
+    "city": "Iowa City",
+    "state": "IA",
+    "conference": "Heartland Conference",
+    "homeArena": "Legacy Fieldhouse"
+  },
+  {
+    "name": "Terrapin Heights",
+    "city": "College Park",
+    "state": "MD",
+    "conference": "Heartland Conference",
+    "homeArena": "Cornerstone Hall"
+  },
+  {
+    "name": "Scarlet Knight Metro",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "conference": "Heartland Conference",
+    "homeArena": "Crestwood Hall"
+  },
+  {
+    "name": "Ducks Valley",
+    "city": "Eugene",
+    "state": "OR",
+    "conference": "Heartland Conference",
+    "homeArena": "Ironwood Center"
+  },
+  {
+    "name": "Bruin Pacific",
+    "city": "Los Angeles",
+    "state": "CA",
+    "conference": "Heartland Conference",
+    "homeArena": "Homestead Pavilion"
+  },
+  {
+    "name": "Trojan Sunset",
+    "city": "Los Angeles",
+    "state": "CA",
+    "conference": "Heartland Conference",
+    "homeArena": "Union Arena"
+  },
+  {
+    "name": "Husky Sound",
+    "city": "Seattle",
+    "state": "WA",
+    "conference": "Heartland Conference",
+    "homeArena": "Bayview Arena"
+  },
+  {
+    "name": "Sooner Heights",
+    "city": "Norman",
+    "state": "OK",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Union Pavilion"
+  },
+  {
+    "name": "Longhorn Ridge",
+    "city": "Austin",
+    "state": "TX",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Crestwood Arena"
+  },
+  {
+    "name": "Jayhawk State",
+    "city": "Lawrence",
+    "state": "KS",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Cornerstone Center"
+  },
+  {
+    "name": "Wildcat Plains",
+    "city": "Manhattan",
+    "state": "KS",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Union Fieldhouse"
+  },
+  {
+    "name": "Cyclone Valley",
+    "city": "Ames",
+    "state": "IA",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Landmark Pavilion"
+  },
+  {
+    "name": "Cougar Timp",
+    "city": "Provo",
+    "state": "UT",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Homestead Fieldhouse"
+  },
+  {
+    "name": "Red Raider Plains",
+    "city": "Lubbock",
+    "state": "TX",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Bayview Hall"
+  },
+  {
+    "name": "Bear Waco",
+    "city": "Waco",
+    "state": "TX",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Anchor Center"
+  },
+  {
+    "name": "Mountaineer Ridge",
+    "city": "Morgantown",
+    "state": "WV",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Riverside Center"
+  },
+  {
+    "name": "Wildcat Tucson",
+    "city": "Tucson",
+    "state": "AZ",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Landmark Arena"
+  },
+  {
+    "name": "Sun Devil Valley",
+    "city": "Tempe",
+    "state": "AZ",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Riverside Hall"
+  },
+  {
+    "name": "Buffalo Rockies",
+    "city": "Boulder",
+    "state": "CO",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Ironwood Hall"
+  },
+  {
+    "name": "Horned Frog Metro",
+    "city": "Fort Worth",
+    "state": "TX",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Fieldhouse Center"
+  },
+  {
+    "name": "Bear Cincinnati",
+    "city": "Cincinnati",
+    "state": "OH",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Ridgeline Pavilion"
+  },
+  {
+    "name": "Cougar Bayou",
+    "city": "Houston",
+    "state": "TX",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Pioneer Center"
+  },
+  {
+    "name": "Knight Orlando",
+    "city": "Orlando",
+    "state": "FL",
+    "conference": "Frontier Athletic Conference",
+    "homeArena": "Crestwood Center"
+  },
+  {
+    "name": "Golden Bay Harbor",
+    "city": "San Francisco",
+    "state": "CA",
+    "conference": "Pacific Summit Conference",
+    "homeArena": "Founders Hall"
+  },
+  {
+    "name": "Beaver Ridge Tech",
+    "city": "Corvallis",
+    "state": "OR",
+    "conference": "Pacific Summit Conference",
+    "homeArena": "Anchor Coliseum"
+  },
+  {
+    "name": "Cougar Palouse",
+    "city": "Pullman",
+    "state": "WA",
+    "conference": "Pacific Summit Conference",
+    "homeArena": "Highland Pavilion"
+  },
+  {
+    "name": "Rebel Sierra",
+    "city": "Las Vegas",
+    "state": "NV",
+    "conference": "Pacific Summit Conference",
+    "homeArena": "Ironwood Pavilion"
+  },
+  {
+    "name": "Aztec Summit",
+    "city": "San Diego",
+    "state": "CA",
+    "conference": "Pacific Summit Conference",
+    "homeArena": "Overlook Center"
+  },
+  {
+    "name": "Wolf Pack Sierra",
+    "city": "Reno",
+    "state": "NV",
+    "conference": "Pacific Summit Conference",
+    "homeArena": "Cornerstone Fieldhouse"
+  },
+  {
+    "name": "Ram Rockies",
+    "city": "Fort Collins",
+    "state": "CO",
+    "conference": "Pacific Summit Conference",
+    "homeArena": "Founders Center"
+  },
+  {
+    "name": "Bulldog Basin",
+    "city": "Fresno",
+    "state": "CA",
+    "conference": "Pacific Summit Conference",
+    "homeArena": "Founders Arena"
+  },
+  {
+    "name": "Lobo Ridge",
+    "city": "Albuquerque",
+    "state": "NM",
+    "conference": "Pacific Summit Conference",
+    "homeArena": "Landmark Center"
+  },
+  {
+    "name": "Bayou State",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Ironwood Coliseum"
+  },
+  {
+    "name": "Crimson Ridge",
+    "city": "Tuscaloosa",
+    "state": "AL",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Fieldhouse Fieldhouse"
+  },
+  {
+    "name": "Volunteer Valley",
+    "city": "Knoxville",
+    "state": "TN",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Anchor Hall"
+  },
+  {
+    "name": "Gator Coastal",
+    "city": "Gainesville",
+    "state": "FL",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Legacy Pavilion"
+  },
+  {
+    "name": "Wildcat Bluegrass",
+    "city": "Lexington",
+    "state": "KY",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Overlook Pavilion"
+  },
+  {
+    "name": "Rebel Delta",
+    "city": "Oxford",
+    "state": "MS",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Summit Fieldhouse"
+  },
+  {
+    "name": "Aggie Highland",
+    "city": "College Station",
+    "state": "TX",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Meridian Center"
+  },
+  {
+    "name": "Commodore Heights",
+    "city": "Nashville",
+    "state": "TN",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Ridgeline Hall"
+  },
+  {
+    "name": "Tiger Bayou",
+    "city": "Starkville",
+    "state": "MS",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Heritage Fieldhouse"
+  },
+  {
+    "name": "Gamecock Carolina",
+    "city": "Columbia",
+    "state": "SC",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Overlook Fieldhouse"
+  },
+  {
+    "name": "Razorback Ozark",
+    "city": "Fayetteville",
+    "state": "AR",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Landmark Fieldhouse"
+  },
+  {
+    "name": "Bulldog Plains",
+    "city": "Athens",
+    "state": "GA",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Cornerstone Arena"
+  },
+  {
+    "name": "War Eagle Valley",
+    "city": "Auburn",
+    "state": "AL",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Fieldhouse Pavilion"
+  },
+  {
+    "name": "Tiger Cotton",
+    "city": "Columbia",
+    "state": "MO",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Homestead Hall"
+  },
+  {
+    "name": "Longhorn Frontier",
+    "city": "Austin",
+    "state": "TX",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Pioneer Hall"
+  },
+  {
+    "name": "Sooner Red",
+    "city": "Norman",
+    "state": "OK",
+    "conference": "Southeastern Legacy Conference",
+    "homeArena": "Cornerstone Pavilion"
+  },
+  {
+    "name": "Hoya Capital",
+    "city": "Washington",
+    "state": "DC",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Pioneer Coliseum"
+  },
+  {
+    "name": "Wildcat Main Line",
+    "city": "Villanova",
+    "state": "PA",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Homestead Coliseum"
+  },
+  {
+    "name": "Bluejay Central",
+    "city": "Omaha",
+    "state": "NE",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Fieldhouse Hall"
+  },
+  {
+    "name": "Friar State",
+    "city": "Providence",
+    "state": "RI",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Meridian Hall"
+  },
+  {
+    "name": "Red Storm Metro",
+    "city": "Queens",
+    "state": "NY",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Heritage Center"
+  },
+  {
+    "name": "Golden Eagle Tech",
+    "city": "Milwaukee",
+    "state": "WI",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Summit Center"
+  },
+  {
+    "name": "Musketeer Valley",
+    "city": "Cincinnati",
+    "state": "OH",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Overlook Coliseum"
+  },
+  {
+    "name": "Pirate Seton",
+    "city": "South Orange",
+    "state": "NJ",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Founders Pavilion"
+  },
+  {
+    "name": "Wildcat Creighton",
+    "city": "Chicago",
+    "state": "IL",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Timberline Center"
+  },
+  {
+    "name": "Butler Bulldog Central",
+    "city": "Indianapolis",
+    "state": "IN",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Riverside Coliseum"
+  },
+  {
+    "name": "Huskie Storrs",
+    "city": "Storrs",
+    "state": "CT",
+    "conference": "Big East Legacy Conference",
+    "homeArena": "Highland Center"
+  },
+  {
+    "name": "Colonial Coast",
+    "city": "Williamsburg",
+    "state": "VA",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Overlook Arena"
+  },
+  {
+    "name": "Seahawk Harbor",
+    "city": "Wilmington",
+    "state": "NC",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Crestwood Coliseum"
+  },
+  {
+    "name": "Retriever Ridge",
+    "city": "Baltimore",
+    "state": "MD",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Timberline Fieldhouse"
+  },
+  {
+    "name": "Owl Liberty",
+    "city": "Philadelphia",
+    "state": "PA",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Landmark Coliseum"
+  },
+  {
+    "name": "Monarch Bay",
+    "city": "Norfolk",
+    "state": "VA",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Heritage Coliseum"
+  },
+  {
+    "name": "Dukes Valley",
+    "city": "Harrisonburg",
+    "state": "VA",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Riverside Pavilion"
+  },
+  {
+    "name": "Ram Newark",
+    "city": "Newark",
+    "state": "DE",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Riverside Arena"
+  },
+  {
+    "name": "Bulldog Drexel",
+    "city": "Philadelphia",
+    "state": "PA",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Highland Coliseum"
+  },
+  {
+    "name": "Explorer Quaker",
+    "city": "Philadelphia",
+    "state": "PA",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Summit Coliseum"
+  },
+  {
+    "name": "Hawk Metro",
+    "city": "Hempstead",
+    "state": "NY",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Timberline Hall"
+  },
+  {
+    "name": "Flame Elon",
+    "city": "Elon",
+    "state": "NC",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Riverside Fieldhouse"
+  },
+  {
+    "name": "Camel Metro",
+    "city": "Buies Creek",
+    "state": "NC",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Ironwood Fieldhouse"
+  },
+  {
+    "name": "Highlander Metro",
+    "city": "Charlotte",
+    "state": "NC",
+    "conference": "Colonial Heritage Conference",
+    "homeArena": "Fieldhouse Arena"
+  },
+  {
+    "name": "Shocker Plains",
+    "city": "Wichita",
+    "state": "KS",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Heritage Pavilion"
+  },
+  {
+    "name": "Redbird Valley",
+    "city": "Normal",
+    "state": "IL",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Highland Fieldhouse"
+  },
+  {
+    "name": "Bradley Ridge",
+    "city": "Peoria",
+    "state": "IL",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Union Coliseum"
+  },
+  {
+    "name": "Saluki Basin",
+    "city": "Carbondale",
+    "state": "IL",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Ridgeline Coliseum"
+  },
+  {
+    "name": "Bear Ozark",
+    "city": "Springfield",
+    "state": "MO",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Legacy Hall"
+  },
+  {
+    "name": "Leatherneck Valley",
+    "city": "Macomb",
+    "state": "IL",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Timberline Pavilion"
+  },
+  {
+    "name": "Sycamore Wabash",
+    "city": "Terre Haute",
+    "state": "IN",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Union Center"
+  },
+  {
+    "name": "Panther Prairie",
+    "city": "Cedar Falls",
+    "state": "IA",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Union Hall"
+  },
+  {
+    "name": "Bison Fargo",
+    "city": "Fargo",
+    "state": "ND",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Founders Coliseum"
+  },
+  {
+    "name": "Jackrabbit Plains",
+    "city": "Brookings",
+    "state": "SD",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Landmark Hall"
+  },
+  {
+    "name": "Racer Valley",
+    "city": "Murray",
+    "state": "KY",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Overlook Hall"
+  },
+  {
+    "name": "Redhawk Ozark",
+    "city": "Cape Girardeau",
+    "state": "MO",
+    "conference": "Missouri Heartland Conference",
+    "homeArena": "Pioneer Pavilion"
+  },
+  {
+    "name": "Grizzly Ridge",
+    "city": "Missoula",
+    "state": "MT",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Pioneer Fieldhouse"
+  },
+  {
+    "name": "Bengal Falls",
+    "city": "Pocatello",
+    "state": "ID",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Homestead Arena"
+  },
+  {
+    "name": "Wildcat Weber",
+    "city": "Ogden",
+    "state": "UT",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Wildcat Weber Arena"
+  },
+  {
+    "name": "Thunderbird Summit",
+    "city": "Ogden",
+    "state": "UT",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Highland Arena"
+  },
+  {
+    "name": "Eagle Cheney",
+    "city": "Cheney",
+    "state": "WA",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Meridian Arena"
+  },
+  {
+    "name": "Bobcat Bozeman",
+    "city": "Bozeman",
+    "state": "MT",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Legacy Center"
+  },
+  {
+    "name": "Viking Portland",
+    "city": "Portland",
+    "state": "OR",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Legacy Arena"
+  },
+  {
+    "name": "Lumberjack Flagstaff",
+    "city": "Flagstaff",
+    "state": "AZ",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Lumberjack Flagstaff Arena"
+  },
+  {
+    "name": "Hornet Sacramento",
+    "city": "Sacramento",
+    "state": "CA",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Ironwood Arena"
+  },
+  {
+    "name": "Racer Rockies",
+    "city": "Greeley",
+    "state": "CO",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Racer Rockies Arena"
+  },
+  {
+    "name": "Griz Northern",
+    "city": "Missoula",
+    "state": "MT",
+    "conference": "Mountain Peaks Conference",
+    "homeArena": "Griz Northern Arena"
+  },
+  {
+    "name": "Jackrabbit Summit",
+    "city": "Brookings",
+    "state": "SD",
+    "conference": "Summit Peak Conference",
+    "homeArena": "Jackrabbit Summit Arena"
+  },
+  {
+    "name": "Bison Summit",
+    "city": "Fargo",
+    "state": "ND",
+    "conference": "Summit Peak Conference",
+    "homeArena": "Bison Summit Arena"
+  },
+  {
+    "name": "Maverick Omaha",
+    "city": "Omaha",
+    "state": "NE",
+    "conference": "Summit Peak Conference",
+    "homeArena": "Maverick Omaha Arena"
+  },
+  {
+    "name": "Leathernecks Denver",
+    "city": "Denver",
+    "state": "CO",
+    "conference": "Summit Peak Conference",
+    "homeArena": "Leathernecks Denver Arena"
+  },
+  {
+    "name": "Guardian Oral Roberts",
+    "city": "Tulsa",
+    "state": "OK",
+    "conference": "Summit Peak Conference",
+    "homeArena": "Guardian Oral Roberts Arena"
+  },
+  {
+    "name": "Bulldog St. Thomas",
+    "city": "St. Paul",
+    "state": "MN",
+    "conference": "Summit Peak Conference",
+    "homeArena": "Bulldog St. Thomas Arena"
+  },
+  {
+    "name": "Bearcat St. Cloud",
+    "city": "St. Cloud",
+    "state": "MN",
+    "conference": "Summit Peak Conference",
+    "homeArena": "Bearcat St. Cloud Arena"
+  },
+  {
+    "name": "Kangaroo Kansas City",
+    "city": "Kansas City",
+    "state": "MO",
+    "conference": "Summit Peak Conference",
+    "homeArena": "Kangaroo Kansas City Arena"
+  },
+  {
+    "name": "Wildcat Western",
+    "city": "Ogden",
+    "state": "UT",
+    "conference": "Summit Peak Conference",
+    "homeArena": "Wildcat Western Arena"
+  },
+  {
+    "name": "Titan Toledo",
+    "city": "Detroit",
+    "state": "MI",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Titan Toledo Arena"
+  },
+  {
+    "name": "Flame Youngstown",
+    "city": "Youngstown",
+    "state": "OH",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Flame Youngstown Arena"
+  },
+  {
+    "name": "Norse Cincinnati",
+    "city": "Highland Heights",
+    "state": "KY",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Norse Cincinnati Arena"
+  },
+  {
+    "name": "Phoenix Milwaukee",
+    "city": "Milwaukee",
+    "state": "WI",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Phoenix Milwaukee Arena"
+  },
+  {
+    "name": "Viking Cleveland",
+    "city": "Cleveland",
+    "state": "OH",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Viking Cleveland Arena"
+  },
+  {
+    "name": "Zip Akron",
+    "city": "Akron",
+    "state": "OH",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Zip Akron Arena"
+  },
+  {
+    "name": "Purple Eagle Niagara",
+    "city": "Niagara",
+    "state": "NY",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Purple Eagle Niagara Arena"
+  },
+  {
+    "name": "Ranger Northern Kentucky",
+    "city": "Highland Heights",
+    "state": "KY",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Ranger Northern Kentucky Arena"
+  },
+  {
+    "name": "Racer Robert Morris",
+    "city": "Moon Township",
+    "state": "PA",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Racer Robert Morris Arena"
+  },
+  {
+    "name": "Crusader Valparaiso",
+    "city": "Valparaiso",
+    "state": "IN",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Crusader Valparaiso Arena"
+  },
+  {
+    "name": "Warrior Wright State",
+    "city": "Dayton",
+    "state": "OH",
+    "conference": "Horizon League Legacy",
+    "homeArena": "Warrior Wright State Arena"
+  },
+  {
+    "name": "Bearcat Memphis",
+    "city": "Memphis",
+    "state": "TN",
+    "conference": "American Frontier Conference",
+    "homeArena": "Bearcat Memphis Arena"
+  },
+  {
+    "name": "Green Wave Bayou",
+    "city": "New Orleans",
+    "state": "LA",
+    "conference": "American Frontier Conference",
+    "homeArena": "Green Wave Bayou Arena"
+  },
+  {
+    "name": "Owl Rice Metro",
+    "city": "Houston",
+    "state": "TX",
+    "conference": "American Frontier Conference",
+    "homeArena": "Owl Rice Metro Arena"
+  },
+  {
+    "name": "Mustang Metroplex",
+    "city": "Dallas",
+    "state": "TX",
+    "conference": "American Frontier Conference",
+    "homeArena": "Mustang Metroplex Arena"
+  },
+  {
+    "name": "Wildcat Wichita",
+    "city": "Wichita",
+    "state": "KS",
+    "conference": "American Frontier Conference",
+    "homeArena": "Wildcat Wichita Arena"
+  },
+  {
+    "name": "49er Charlotte",
+    "city": "Charlotte",
+    "state": "NC",
+    "conference": "American Frontier Conference",
+    "homeArena": "49er Charlotte Arena"
+  },
+  {
+    "name": "Blue Devil Central Florida",
+    "city": "Orlando",
+    "state": "FL",
+    "conference": "American Frontier Conference",
+    "homeArena": "Blue Devil Central Florida Arena"
+  },
+  {
+    "name": "Bull Tampa",
+    "city": "Tampa",
+    "state": "FL",
+    "conference": "American Frontier Conference",
+    "homeArena": "Bull Tampa Arena"
+  },
+  {
+    "name": "Golden Hurricane Tulsa",
+    "city": "Tulsa",
+    "state": "OK",
+    "conference": "American Frontier Conference",
+    "homeArena": "Golden Hurricane Tulsa Arena"
+  },
+  {
+    "name": "Roadrunner Alamo",
+    "city": "San Antonio",
+    "state": "TX",
+    "conference": "American Frontier Conference",
+    "homeArena": "Roadrunner Alamo Arena"
+  },
+  {
+    "name": "Panther Pitt Metro",
+    "city": "Fort Worth",
+    "state": "TX",
+    "conference": "American Frontier Conference",
+    "homeArena": "Panther Pitt Metro Arena"
+  },
+  {
+    "name": "Cougar Bayou Metro",
+    "city": "Houston",
+    "state": "TX",
+    "conference": "American Frontier Conference",
+    "homeArena": "Cougar Bayou Metro Arena"
+  },
+  {
+    "name": "Mean Green North Metro",
+    "city": "Denton",
+    "state": "TX",
+    "conference": "American Frontier Conference",
+    "homeArena": "Mean Green North Metro Arena"
+  },
+  {
+    "name": "Hilltopper Bowling Green",
+    "city": "Bowling Green",
+    "state": "KY",
+    "conference": "American Frontier Conference",
+    "homeArena": "Hilltopper Bowling Green Arena"
+  },
+  {
+    "name": "Peacock Queens",
+    "city": "Queens",
+    "state": "NY",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Peacock Queens Arena"
+  },
+  {
+    "name": "Gael Riverdale",
+    "city": "Riverdale",
+    "state": "NY",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Gael Riverdale Arena"
+  },
+  {
+    "name": "Jasper Metro",
+    "city": "Jersey City",
+    "state": "NJ",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Jasper Metro Arena"
+  },
+  {
+    "name": "Metro Fairfield",
+    "city": "Fairfield",
+    "state": "CT",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Metro Fairfield Arena"
+  },
+  {
+    "name": "Bonnie St. Bonaventure",
+    "city": "Olean",
+    "state": "NY",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Bonnie St. Bonaventure Arena"
+  },
+  {
+    "name": "Purple Eagle Metro",
+    "city": "Niagara Falls",
+    "state": "NY",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Purple Eagle Metro Arena"
+  },
+  {
+    "name": "Bobcat Quinnipiac",
+    "city": "Hamden",
+    "state": "CT",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Bobcat Quinnipiac Arena"
+  },
+  {
+    "name": "Retriever Siena",
+    "city": "Loudonville",
+    "state": "NY",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Retriever Siena Arena"
+  },
+  {
+    "name": "Mount St. Mary Metro",
+    "city": "Emmitsburg",
+    "state": "MD",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Mount St. Mary Metro Arena"
+  },
+  {
+    "name": "Canisius Metro",
+    "city": "Buffalo",
+    "state": "NY",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Canisius Metro Arena"
+  },
+  {
+    "name": "Marist Metro",
+    "city": "Poughkeepsie",
+    "state": "NY",
+    "conference": "Metro Athletic Conference",
+    "homeArena": "Marist Metro Arena"
+  },
+  {
+    "name": "Bronco Kalamazoo",
+    "city": "Kalamazoo",
+    "state": "MI",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Bronco Kalamazoo Arena"
+  },
+  {
+    "name": "Chippewa Mount Pleasant",
+    "city": "Mount Pleasant",
+    "state": "MI",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Chippewa Mount Pleasant Arena"
+  },
+  {
+    "name": "Falcon Bowling Green",
+    "city": "Bowling Green",
+    "state": "OH",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Falcon Bowling Green Arena"
+  },
+  {
+    "name": "Redhawk Oxford",
+    "city": "Oxford",
+    "state": "OH",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Redhawk Oxford Arena"
+  },
+  {
+    "name": "Rocket Toledo",
+    "city": "Toledo",
+    "state": "OH",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Rocket Toledo Arena"
+  },
+  {
+    "name": "Cardinal Muncie",
+    "city": "Muncie",
+    "state": "IN",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Cardinal Muncie Arena"
+  },
+  {
+    "name": "Golden Flash Kent",
+    "city": "Kent",
+    "state": "OH",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Golden Flash Kent Arena"
+  },
+  {
+    "name": "Eagle Ypsilanti",
+    "city": "Ypsilanti",
+    "state": "MI",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Eagle Ypsilanti Arena"
+  },
+  {
+    "name": "Husky DeKalb",
+    "city": "DeKalb",
+    "state": "IL",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Husky DeKalb Arena"
+  },
+  {
+    "name": "Bobcat Athens",
+    "city": "Athens",
+    "state": "OH",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Bobcat Athens Arena"
+  },
+  {
+    "name": "Minuteman Amherst",
+    "city": "Amherst",
+    "state": "MA",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Minuteman Amherst Arena"
+  },
+  {
+    "name": "Zip Rubber",
+    "city": "Akron",
+    "state": "OH",
+    "conference": "Mid-American Legacy Conference",
+    "homeArena": "Zip Rubber Arena"
+  },
+  {
+    "name": "Sun Belt Panther",
+    "city": "Statesboro",
+    "state": "GA",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Sun Belt Panther Arena"
+  },
+  {
+    "name": "Trojan Troy",
+    "city": "Troy",
+    "state": "AL",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Trojan Troy Arena"
+  },
+  {
+    "name": "Jaguar Mobile",
+    "city": "Mobile",
+    "state": "AL",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Jaguar Mobile Arena"
+  },
+  {
+    "name": "Ragin' Bayou",
+    "city": "Lafayette",
+    "state": "LA",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Ragin' Bayou Arena"
+  },
+  {
+    "name": "Warhawk Monroe",
+    "city": "Monroe",
+    "state": "LA",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Warhawk Monroe Arena"
+  },
+  {
+    "name": "Owl Coastal Carolina",
+    "city": "Conway",
+    "state": "SC",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Owl Coastal Carolina Arena"
+  },
+  {
+    "name": "Chanticleer Coastal",
+    "city": "Conway",
+    "state": "SC",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Chanticleer Coastal Arena"
+  },
+  {
+    "name": "Eagle Georgia Southern",
+    "city": "Statesboro",
+    "state": "GA",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Eagle Georgia Southern Arena"
+  },
+  {
+    "name": "Blazer Birmingham",
+    "city": "Birmingham",
+    "state": "AL",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Blazer Birmingham Arena"
+  },
+  {
+    "name": "49er Arlington",
+    "city": "Arlington",
+    "state": "TX",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "49er Arlington Arena"
+  },
+  {
+    "name": "Islander Corpus",
+    "city": "Corpus Christi",
+    "state": "TX",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Islander Corpus Arena"
+  },
+  {
+    "name": "Hatter DeLand",
+    "city": "DeLand",
+    "state": "FL",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Hatter DeLand Arena"
+  },
+  {
+    "name": "Owl Kennesaw",
+    "city": "Kennesaw",
+    "state": "GA",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Owl Kennesaw Arena"
+  },
+  {
+    "name": "Bulldog James Madison Coastal",
+    "city": "Harrisonburg",
+    "state": "VA",
+    "conference": "Sunbelt Coastal Conference",
+    "homeArena": "Bulldog James Madison Coastal Arena"
+  },
+  {
+    "name": "Miner El Paso",
+    "city": "El Paso",
+    "state": "TX",
+    "conference": "Conference USA Frontier",
+    "homeArena": "Miner El Paso Arena"
+  },
+  {
+    "name": "Roadrunner San Antonio",
+    "city": "San Antonio",
+    "state": "TX",
+    "conference": "Conference USA Frontier",
+    "homeArena": "Roadrunner San Antonio Arena"
+  },
+  {
+    "name": "Bulldog Ruston",
+    "city": "Ruston",
+    "state": "LA",
+    "conference": "Conference USA Frontier",
+    "homeArena": "Bulldog Ruston Arena"
+  },
+  {
+    "name": "Owl Rice",
+    "city": "Houston",
+    "state": "TX",
+    "conference": "Conference USA Frontier",
+    "homeArena": "Owl Rice Arena"
+  },
+  {
+    "name": "Blue Raider Murfreesboro",
+    "city": "Murfreesboro",
+    "state": "TN",
+    "conference": "Conference USA Frontier",
+    "homeArena": "Blue Raider Murfreesboro Arena"
+  },
+  {
+    "name": "Golden Eagle Hattiesburg",
+    "city": "Hattiesburg",
+    "state": "MS",
+    "conference": "Conference USA Frontier",
+    "homeArena": "Golden Eagle Hattiesburg Arena"
+  },
+  {
+    "name": "49er Charlotte Metro",
+    "city": "Charlotte",
+    "state": "NC",
+    "conference": "Conference USA Frontier",
+    "homeArena": "49er Charlotte Metro Arena"
+  },
+  {
+    "name": "Hilltopper Western Metro",
+    "city": "Bowling Green",
+    "state": "KY",
+    "conference": "Conference USA Frontier",
+    "homeArena": "Hilltopper Western Metro Arena"
+  },
+  {
+    "name": "Blue Hen Newark",
+    "city": "Newark",
+    "state": "DE",
+    "conference": "Conference USA Frontier",
+    "homeArena": "Blue Hen Newark Arena"
+  },
+  {
+    "name": "Bear Missouri State",
+    "city": "Springfield",
+    "state": "MO",
+    "conference": "Conference USA Frontier",
+    "homeArena": "Bear Missouri State Arena"
+  },
+  {
+    "name": "Racer Murray",
+    "city": "Murray",
+    "state": "KY",
+    "conference": "Ohio Valley Frontier",
+    "homeArena": "Racer Murray Arena"
+  },
+  {
+    "name": "Governor Clarksville",
+    "city": "Clarksville",
+    "state": "TN",
+    "conference": "Ohio Valley Frontier",
+    "homeArena": "Governor Clarksville Arena"
+  },
+  {
+    "name": "Redhawk Cape",
+    "city": "Cape Girardeau",
+    "state": "MO",
+    "conference": "Ohio Valley Frontier",
+    "homeArena": "Redhawk Cape Arena"
+  },
+  {
+    "name": "Eagle Morehead",
+    "city": "Morehead",
+    "state": "KY",
+    "conference": "Ohio Valley Frontier",
+    "homeArena": "Eagle Morehead Arena"
+  },
+  {
+    "name": "Colonel Richmond",
+    "city": "Richmond",
+    "state": "KY",
+    "conference": "Ohio Valley Frontier",
+    "homeArena": "Colonel Richmond Arena"
+  },
+  {
+    "name": "Skyhawk Martin",
+    "city": "Martin",
+    "state": "TN",
+    "conference": "Ohio Valley Frontier",
+    "homeArena": "Skyhawk Martin Arena"
+  },
+  {
+    "name": "Bear Belmont",
+    "city": "Nashville",
+    "state": "TN",
+    "conference": "Ohio Valley Frontier",
+    "homeArena": "Bear Belmont Arena"
+  },
+  {
+    "name": "Cougar Southeast Missouri",
+    "city": "Cape Girardeau",
+    "state": "MO",
+    "conference": "Ohio Valley Frontier",
+    "homeArena": "Cougar Southeast Missouri Arena"
+  },
+  {
+    "name": "Buccaneer Charleston",
+    "city": "Charleston",
+    "state": "WV",
+    "conference": "Ohio Valley Frontier",
+    "homeArena": "Buccaneer Charleston Arena"
+  },
+  {
+    "name": "Golden Eagle Tennessee Tech",
+    "city": "Cookeville",
+    "state": "TN",
+    "conference": "Ohio Valley Frontier",
+    "homeArena": "Golden Eagle Tennessee Tech Arena"
+  },
+  {
+    "name": "Camel Buies Creek",
+    "city": "Buies Creek",
+    "state": "NC",
+    "conference": "Big South Frontier",
+    "homeArena": "Camel Buies Creek Arena"
+  },
+  {
+    "name": "Flame Elon Ridge",
+    "city": "Elon",
+    "state": "NC",
+    "conference": "Big South Frontier",
+    "homeArena": "Flame Elon Ridge Arena"
+  },
+  {
+    "name": "Bulldog Gardner-Webb",
+    "city": "Boiling Springs",
+    "state": "NC",
+    "conference": "Big South Frontier",
+    "homeArena": "Bulldog Gardner-Webb Arena"
+  },
+  {
+    "name": "Buccaneer Charleston Southern",
+    "city": "Charleston",
+    "state": "SC",
+    "conference": "Big South Frontier",
+    "homeArena": "Buccaneer Charleston Southern Arena"
+  },
+  {
+    "name": "Highlander Radford",
+    "city": "Radford",
+    "state": "VA",
+    "conference": "Big South Frontier",
+    "homeArena": "Highlander Radford Arena"
+  },
+  {
+    "name": "Winthrop Eagle",
+    "city": "Rock Hill",
+    "state": "SC",
+    "conference": "Big South Frontier",
+    "homeArena": "Winthrop Eagle Arena"
+  },
+  {
+    "name": "Bear UNC Asheville",
+    "city": "Asheville",
+    "state": "NC",
+    "conference": "Big South Frontier",
+    "homeArena": "Bear UNC Asheville Arena"
+  },
+  {
+    "name": "Trojan Longwood",
+    "city": "Farmville",
+    "state": "VA",
+    "conference": "Big South Frontier",
+    "homeArena": "Trojan Longwood Arena"
+  },
+  {
+    "name": "Presbyterian Blue Hose",
+    "city": "Clinton",
+    "state": "SC",
+    "conference": "Big South Frontier",
+    "homeArena": "Presbyterian Blue Hose Arena"
+  },
+  {
+    "name": "Hornet Delaware State",
+    "city": "Dover",
+    "state": "DE",
+    "conference": "Big South Frontier",
+    "homeArena": "Hornet Delaware State Arena"
+  },
+  {
+    "name": "Monarch Old Dominion Metro",
+    "city": "Norfolk",
+    "state": "VA",
+    "conference": "Big South Frontier",
+    "homeArena": "Monarch Old Dominion Metro Arena"
+  },
+  {
+    "name": "Paladin Furman",
+    "city": "Greenville",
+    "state": "SC",
+    "conference": "Southern Heritage Conference",
+    "homeArena": "Paladin Furman Arena"
+  },
+  {
+    "name": "Mocassin Chattanooga",
+    "city": "Chattanooga",
+    "state": "TN",
+    "conference": "Southern Heritage Conference",
+    "homeArena": "Mocassin Chattanooga Arena"
+  },
+  {
+    "name": "Terrier Wofford",
+    "city": "Spartanburg",
+    "state": "SC",
+    "conference": "Southern Heritage Conference",
+    "homeArena": "Terrier Wofford Arena"
+  },
+  {
+    "name": "Catamount Cullowhee",
+    "city": "Cullowhee",
+    "state": "NC",
+    "conference": "Southern Heritage Conference",
+    "homeArena": "Catamount Cullowhee Arena"
+  },
+  {
+    "name": "Bulldog The Citadel",
+    "city": "Charleston",
+    "state": "SC",
+    "conference": "Southern Heritage Conference",
+    "homeArena": "Bulldog The Citadel Arena"
+  },
+  {
+    "name": "Buccaneer Johnson City",
+    "city": "Johnson City",
+    "state": "TN",
+    "conference": "Southern Heritage Conference",
+    "homeArena": "Buccaneer Johnson City Arena"
+  },
+  {
+    "name": "Eagle Boone",
+    "city": "Boone",
+    "state": "NC",
+    "conference": "Southern Heritage Conference",
+    "homeArena": "Eagle Boone Arena"
+  },
+  {
+    "name": "Bear Mercer",
+    "city": "Macon",
+    "state": "GA",
+    "conference": "Southern Heritage Conference",
+    "homeArena": "Bear Mercer Arena"
+  },
+  {
+    "name": "Governor Samford",
+    "city": "Birmingham",
+    "state": "AL",
+    "conference": "Southern Heritage Conference",
+    "homeArena": "Governor Samford Arena"
+  },
+  {
+    "name": "Phoenix Chattanooga Metro",
+    "city": "Chattanooga",
+    "state": "TN",
+    "conference": "Southern Heritage Conference",
+    "homeArena": "Phoenix Chattanooga Metro Arena"
+  },
+  {
+    "name": "Lion Southeastern Louisiana",
+    "city": "Hammond",
+    "state": "LA",
+    "conference": "Southland Frontier",
+    "homeArena": "Lion Southeastern Louisiana Arena"
+  },
+  {
+    "name": "Bearkat Huntsville",
+    "city": "Huntsville",
+    "state": "TX",
+    "conference": "Southland Frontier",
+    "homeArena": "Bearkat Huntsville Arena"
+  },
+  {
+    "name": "Demon Natchitoches",
+    "city": "Natchitoches",
+    "state": "LA",
+    "conference": "Southland Frontier",
+    "homeArena": "Demon Natchitoches Arena"
+  },
+  {
+    "name": "Cardinal Lamar",
+    "city": "Beaumont",
+    "state": "TX",
+    "conference": "Southland Frontier",
+    "homeArena": "Cardinal Lamar Arena"
+  },
+  {
+    "name": "Islander Corpus Christi",
+    "city": "Corpus Christi",
+    "state": "TX",
+    "conference": "Southland Frontier",
+    "homeArena": "Islander Corpus Christi Arena"
+  },
+  {
+    "name": "Leopard Prairie View Metro",
+    "city": "Prairie View",
+    "state": "TX",
+    "conference": "Southland Frontier",
+    "homeArena": "Leopard Prairie View Metro Arena"
+  },
+  {
+    "name": "Bison Lion Grambling",
+    "city": "Grambling",
+    "state": "LA",
+    "conference": "Southland Frontier",
+    "homeArena": "Bison Lion Grambling Arena"
+  },
+  {
+    "name": "Trailblazer New Orleans",
+    "city": "New Orleans",
+    "state": "LA",
+    "conference": "Southland Frontier",
+    "homeArena": "Trailblazer New Orleans Arena"
+  },
+  {
+    "name": "Jaguar Southern",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "conference": "Southland Frontier",
+    "homeArena": "Jaguar Southern Arena"
+  },
+  {
+    "name": "Lumberjack Nacogdoches",
+    "city": "Nacogdoches",
+    "state": "TX",
+    "conference": "Southland Frontier",
+    "homeArena": "Lumberjack Nacogdoches Arena"
+  },
+  {
+    "name": "Warhawk Monroe Metro",
+    "city": "Monroe",
+    "state": "LA",
+    "conference": "Southland Frontier",
+    "homeArena": "Warhawk Monroe Metro Arena"
+  },
+  {
+    "name": "Redwolf Jonesboro",
+    "city": "Jonesboro",
+    "state": "AR",
+    "conference": "Southland Frontier",
+    "homeArena": "Redwolf Jonesboro Arena"
+  },
+  {
+    "name": "Wolfpack Nevada",
+    "city": "Reno",
+    "state": "NV",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Wolfpack Nevada Arena"
+  },
+  {
+    "name": "Roadrunner Grand Canyon",
+    "city": "Phoenix",
+    "state": "AZ",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Roadrunner Grand Canyon Arena"
+  },
+  {
+    "name": "Aggie Vegas",
+    "city": "Las Vegas",
+    "state": "NV",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Aggie Vegas Arena"
+  },
+  {
+    "name": "Islander Seattle",
+    "city": "Seattle",
+    "state": "WA",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Islander Seattle Arena"
+  },
+  {
+    "name": "Mustang Cal Poly",
+    "city": "San Luis Obispo",
+    "state": "CA",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Mustang Cal Poly Arena"
+  },
+  {
+    "name": "Gaucho Santa Barbara",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Gaucho Santa Barbara Arena"
+  },
+  {
+    "name": "Highlander Riverside",
+    "city": "Riverside",
+    "state": "CA",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Highlander Riverside Arena"
+  },
+  {
+    "name": "Anteater Irvine",
+    "city": "Irvine",
+    "state": "CA",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Anteater Irvine Arena"
+  },
+  {
+    "name": "Titan Fullerton",
+    "city": "Fullerton",
+    "state": "CA",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Titan Fullerton Arena"
+  },
+  {
+    "name": "Matador Northridge",
+    "city": "Northridge",
+    "state": "CA",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Matador Northridge Arena"
+  },
+  {
+    "name": "49er Long Beach",
+    "city": "Long Beach",
+    "state": "CA",
+    "conference": "Western Frontier Conference",
+    "homeArena": "49er Long Beach Arena"
+  },
+  {
+    "name": "Wave Malibu",
+    "city": "Malibu",
+    "state": "CA",
+    "conference": "Western Frontier Conference",
+    "homeArena": "Wave Malibu Arena"
+  },
+  {
+    "name": "Owl Kennesaw Metro",
+    "city": "Kennesaw",
+    "state": "GA",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Owl Kennesaw Metro Arena"
+  },
+  {
+    "name": "Eagle Jacksonville",
+    "city": "Jacksonville",
+    "state": "FL",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Eagle Jacksonville Arena"
+  },
+  {
+    "name": "Shark Jacksonville State",
+    "city": "Jacksonville",
+    "state": "AL",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Shark Jacksonville State Arena"
+  },
+  {
+    "name": "Trojan Troy Metro",
+    "city": "Troy",
+    "state": "AL",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Trojan Troy Metro Arena"
+  },
+  {
+    "name": "Skyhawk North Alabama",
+    "city": "Florence",
+    "state": "AL",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Skyhawk North Alabama Arena"
+  },
+  {
+    "name": "Bellarmine Knight",
+    "city": "Louisville",
+    "state": "KY",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Bellarmine Knight Arena"
+  },
+  {
+    "name": "Blue Raider Central Arkansas",
+    "city": "Conway",
+    "state": "AR",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Blue Raider Central Arkansas Arena"
+  },
+  {
+    "name": "Osprey North Florida",
+    "city": "Jacksonville",
+    "state": "FL",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Osprey North Florida Arena"
+  },
+  {
+    "name": "Bobcat Lipscomb",
+    "city": "Nashville",
+    "state": "TN",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Bobcat Lipscomb Arena"
+  },
+  {
+    "name": "Wave Stetson",
+    "city": "DeLand",
+    "state": "FL",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Wave Stetson Arena"
+  },
+  {
+    "name": "Eagle Austin Peay",
+    "city": "Clarksville",
+    "state": "TN",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Eagle Austin Peay Arena"
+  },
+  {
+    "name": "Bison Queens Charlotte",
+    "city": "Charlotte",
+    "state": "NC",
+    "conference": "Atlantic Sun Coastal",
+    "homeArena": "Bison Queens Charlotte Arena"
+  },
+  {
+    "name": "Bulldog Bethune",
+    "city": "Daytona Beach",
+    "state": "FL",
+    "conference": "MEAC Coastal Frontier",
+    "homeArena": "Bulldog Bethune Arena"
+  },
+  {
+    "name": "Aggie Greensboro",
+    "city": "Greensboro",
+    "state": "NC",
+    "conference": "MEAC Coastal Frontier",
+    "homeArena": "Aggie Greensboro Arena"
+  },
+  {
+    "name": "Eagle Fayetteville",
+    "city": "Fayetteville",
+    "state": "NC",
+    "conference": "MEAC Coastal Frontier",
+    "homeArena": "Eagle Fayetteville Arena"
+  },
+  {
+    "name": "Hornet Delaware Metro",
+    "city": "Dover",
+    "state": "DE",
+    "conference": "MEAC Coastal Frontier",
+    "homeArena": "Hornet Delaware Metro Arena"
+  },
+  {
+    "name": "Bison Howard",
+    "city": "Washington",
+    "state": "DC",
+    "conference": "MEAC Coastal Frontier",
+    "homeArena": "Bison Howard Arena"
+  },
+  {
+    "name": "Rattler Tallahassee",
+    "city": "Tallahassee",
+    "state": "FL",
+    "conference": "MEAC Coastal Frontier",
+    "homeArena": "Rattler Tallahassee Arena"
+  },
+  {
+    "name": "Hawk Maryland Eastern Shore",
+    "city": "Princess Anne",
+    "state": "MD",
+    "conference": "MEAC Coastal Frontier",
+    "homeArena": "Hawk Maryland Eastern Shore Arena"
+  },
+  {
+    "name": "Trojan Norfolk",
+    "city": "Norfolk",
+    "state": "VA",
+    "conference": "MEAC Coastal Frontier",
+    "homeArena": "Trojan Norfolk Arena"
+  },
+  {
+    "name": "Bulldog South Carolina State",
+    "city": "Orangeburg",
+    "state": "SC",
+    "conference": "MEAC Coastal Frontier",
+    "homeArena": "Bulldog South Carolina State Arena"
+  },
+  {
+    "name": "Tiger Grambling",
+    "city": "Grambling",
+    "state": "LA",
+    "conference": "SWAC Frontier",
+    "homeArena": "Tiger Grambling Arena"
+  },
+  {
+    "name": "Bulldog Jackson",
+    "city": "Jackson",
+    "state": "MS",
+    "conference": "SWAC Frontier",
+    "homeArena": "Bulldog Jackson Arena"
+  },
+  {
+    "name": "Panther Prairie View",
+    "city": "Prairie View",
+    "state": "TX",
+    "conference": "SWAC Frontier",
+    "homeArena": "Panther Prairie View Arena"
+  },
+  {
+    "name": "Wildcat Bethune Metro",
+    "city": "Itta Bena",
+    "state": "MS",
+    "conference": "SWAC Frontier",
+    "homeArena": "Wildcat Bethune Metro Arena"
+  },
+  {
+    "name": "Golden Lion Pine Bluff",
+    "city": "Pine Bluff",
+    "state": "AR",
+    "conference": "SWAC Frontier",
+    "homeArena": "Golden Lion Pine Bluff Arena"
+  },
+  {
+    "name": "Bison Alcorn",
+    "city": "Lorman",
+    "state": "MS",
+    "conference": "SWAC Frontier",
+    "homeArena": "Bison Alcorn Arena"
+  },
+  {
+    "name": "Panther Southern",
+    "city": "Baton Rouge",
+    "state": "LA",
+    "conference": "SWAC Frontier",
+    "homeArena": "Panther Southern Arena"
+  },
+  {
+    "name": "Bulldog Alabama State",
+    "city": "Montgomery",
+    "state": "AL",
+    "conference": "SWAC Frontier",
+    "homeArena": "Bulldog Alabama State Arena"
+  },
+  {
+    "name": "Hornet Alabama A&M",
+    "city": "Normal",
+    "state": "AL",
+    "conference": "SWAC Frontier",
+    "homeArena": "Hornet Alabama A&M Arena"
+  },
+  {
+    "name": "Delta Devil Itta Bena",
+    "city": "Itta Bena",
+    "state": "MS",
+    "conference": "SWAC Frontier",
+    "homeArena": "Delta Devil Itta Bena Arena"
+  },
+  {
+    "name": "Rattler Florida Metro",
+    "city": "Tallahassee",
+    "state": "FL",
+    "conference": "SWAC Frontier",
+    "homeArena": "Rattler Florida Metro Arena"
+  },
+  {
+    "name": "Wildcat Arkansas Pine Bluff",
+    "city": "Pine Bluff",
+    "state": "AR",
+    "conference": "SWAC Frontier",
+    "homeArena": "Wildcat Arkansas Pine Bluff Arena"
+  },
+  {
+    "name": "Crimson Cambridge",
+    "city": "Cambridge",
+    "state": "MA",
+    "conference": "Ivy Legacy Conference",
+    "homeArena": "Crimson Cambridge Arena"
+  },
+  {
+    "name": "Bulldog New Haven",
+    "city": "New Haven",
+    "state": "CT",
+    "conference": "Ivy Legacy Conference",
+    "homeArena": "Bulldog New Haven Arena"
+  },
+  {
+    "name": "Big Red Ithaca",
+    "city": "Ithaca",
+    "state": "NY",
+    "conference": "Ivy Legacy Conference",
+    "homeArena": "Big Red Ithaca Arena"
+  },
+  {
+    "name": "Quaker Philadelphia Metro",
+    "city": "Philadelphia",
+    "state": "PA",
+    "conference": "Ivy Legacy Conference",
+    "homeArena": "Quaker Philadelphia Metro Arena"
+  },
+  {
+    "name": "Tiger Princeton",
+    "city": "Princeton",
+    "state": "NJ",
+    "conference": "Ivy Legacy Conference",
+    "homeArena": "Tiger Princeton Arena"
+  },
+  {
+    "name": "Lion Morningside",
+    "city": "New York",
+    "state": "NY",
+    "conference": "Ivy Legacy Conference",
+    "homeArena": "Lion Morningside Arena"
+  },
+  {
+    "name": "Bear Providence Metro",
+    "city": "Providence",
+    "state": "RI",
+    "conference": "Ivy Legacy Conference",
+    "homeArena": "Bear Providence Metro Arena"
+  },
+  {
+    "name": "Big Green Hanover",
+    "city": "Hanover",
+    "state": "NH",
+    "conference": "Ivy Legacy Conference",
+    "homeArena": "Big Green Hanover Arena"
+  },
+  {
+    "name": "Blackbird Long Island",
+    "city": "Brooklyn",
+    "state": "NY",
+    "conference": "Northeast Frontier Conference",
+    "homeArena": "Blackbird Long Island Arena"
+  },
+  {
+    "name": "Terrier Boston Metro",
+    "city": "Boston",
+    "state": "MA",
+    "conference": "Northeast Frontier Conference",
+    "homeArena": "Terrier Boston Metro Arena"
+  },
+  {
+    "name": "Purple Knight Bridgeport",
+    "city": "West Haven",
+    "state": "CT",
+    "conference": "Northeast Frontier Conference",
+    "homeArena": "Purple Knight Bridgeport Arena"
+  },
+  {
+    "name": "Bobcat Central Connecticut",
+    "city": "New Britain",
+    "state": "CT",
+    "conference": "Northeast Frontier Conference",
+    "homeArena": "Bobcat Central Connecticut Arena"
+  },
+  {
+    "name": "Colonial Robert Morris Metro",
+    "city": "Moon Township",
+    "state": "PA",
+    "conference": "Northeast Frontier Conference",
+    "homeArena": "Colonial Robert Morris Metro Arena"
+  },
+  {
+    "name": "Blue Hawk Metro",
+    "city": "Wilkes-Barre",
+    "state": "PA",
+    "conference": "Northeast Frontier Conference",
+    "homeArena": "Blue Hawk Metro Arena"
+  },
+  {
+    "name": "Cougar Saint Francis",
+    "city": "Loretto",
+    "state": "PA",
+    "conference": "Northeast Frontier Conference",
+    "homeArena": "Cougar Saint Francis Arena"
+  },
+  {
+    "name": "Highlander Wagner",
+    "city": "Staten Island",
+    "state": "NY",
+    "conference": "Northeast Frontier Conference",
+    "homeArena": "Highlander Wagner Arena"
+  },
+  {
+    "name": "Bearcat Chicago Metro",
+    "city": "Chicago",
+    "state": "IL",
+    "conference": "Northeast Frontier Conference",
+    "homeArena": "Bearcat Chicago Metro Arena"
+  },
+  {
+    "name": "Black Knight Army",
+    "city": "West Point",
+    "state": "NY",
+    "conference": "Patriot Legacy Conference",
+    "homeArena": "Black Knight Army Arena"
+  },
+  {
+    "name": "Mountain Hawk Bethlehem",
+    "city": "Bethlehem",
+    "state": "PA",
+    "conference": "Patriot Legacy Conference",
+    "homeArena": "Mountain Hawk Bethlehem Arena"
+  },
+  {
+    "name": "Colonial Georgetown Metro",
+    "city": "Washington",
+    "state": "DC",
+    "conference": "Patriot Legacy Conference",
+    "homeArena": "Colonial Georgetown Metro Arena"
+  },
+  {
+    "name": "Patriot Boston Metro",
+    "city": "Boston",
+    "state": "MA",
+    "conference": "Patriot Legacy Conference",
+    "homeArena": "Patriot Boston Metro Arena"
+  },
+  {
+    "name": "Bison Lewisburg",
+    "city": "Lewisburg",
+    "state": "PA",
+    "conference": "Patriot Legacy Conference",
+    "homeArena": "Bison Lewisburg Arena"
+  },
+  {
+    "name": "Leopard Easton",
+    "city": "Easton",
+    "state": "PA",
+    "conference": "Patriot Legacy Conference",
+    "homeArena": "Leopard Easton Arena"
+  },
+  {
+    "name": "Raider Colgate",
+    "city": "Hamilton",
+    "state": "NY",
+    "conference": "Patriot Legacy Conference",
+    "homeArena": "Raider Colgate Arena"
+  },
+  {
+    "name": "Crusader Worcester",
+    "city": "Worcester",
+    "state": "MA",
+    "conference": "Patriot Legacy Conference",
+    "homeArena": "Crusader Worcester Arena"
+  },
+  {
+    "name": "Duke Loyola Metro",
+    "city": "Baltimore",
+    "state": "MD",
+    "conference": "Patriot Legacy Conference",
+    "homeArena": "Duke Loyola Metro Arena"
+  },
+  {
+    "name": "Highlander Lehigh Metro",
+    "city": "Annapolis",
+    "state": "MD",
+    "conference": "Patriot Legacy Conference",
+    "homeArena": "Highlander Lehigh Metro Arena"
+  },
+  {
+    "name": "Great Dane Albany",
+    "city": "Albany",
+    "state": "NY",
+    "conference": "America East Frontier",
+    "homeArena": "Great Dane Albany Arena"
+  },
+  {
+    "name": "Retriever Baltimore Metro",
+    "city": "Baltimore",
+    "state": "MD",
+    "conference": "America East Frontier",
+    "homeArena": "Retriever Baltimore Metro Arena"
+  },
+  {
+    "name": "Black Bear Orono",
+    "city": "Orono",
+    "state": "ME",
+    "conference": "America East Frontier",
+    "homeArena": "Black Bear Orono Arena"
+  },
+  {
+    "name": "Catamount Burlington",
+    "city": "Burlington",
+    "state": "VT",
+    "conference": "America East Frontier",
+    "homeArena": "Catamount Burlington Arena"
+  },
+  {
+    "name": "River Hawk Lowell",
+    "city": "Lowell",
+    "state": "MA",
+    "conference": "America East Frontier",
+    "homeArena": "River Hawk Lowell Arena"
+  },
+  {
+    "name": "Seawolf Stony Brook",
+    "city": "Stony Brook",
+    "state": "NY",
+    "conference": "America East Frontier",
+    "homeArena": "Seawolf Stony Brook Arena"
+  },
+  {
+    "name": "Bulldog Binghamton",
+    "city": "Binghamton",
+    "state": "NY",
+    "conference": "America East Frontier",
+    "homeArena": "Bulldog Binghamton Arena"
+  },
+  {
+    "name": "Hawk New Hampshire Metro",
+    "city": "Durham",
+    "state": "NH",
+    "conference": "America East Frontier",
+    "homeArena": "Hawk New Hampshire Metro Arena"
+  },
+  {
+    "name": "Bearcat Bryant",
+    "city": "Smithfield",
+    "state": "RI",
+    "conference": "America East Frontier",
+    "homeArena": "Bearcat Bryant Arena"
+  }
+]
