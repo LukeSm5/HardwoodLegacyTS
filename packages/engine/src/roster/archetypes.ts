@@ -55,7 +55,7 @@ export function isArchetypeTransition(oldArchetype: ArchetypeId, newArchetype: A
 }
 
 export function getRatingRanges(archetype: ArchetypeId): Record<RatingKey, readonly [number, number]> {
-    const a: Archetype= ARCHETYPES[archetype];
+    const a: Archetype = ARCHETYPES[archetype];
     const ranges = {} as Record<RatingKey, readonly [number, number]>;
     for (const stat of ALL_RATING_KEYS) {
         ranges[stat] = a.ratingOverrides[stat] ?? DEFAULT_RATING_RANGE;
