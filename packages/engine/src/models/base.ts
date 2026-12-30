@@ -1,5 +1,5 @@
 export interface PersonBase {
-    playerId: string;
+    id: string;
     name: string;
     position: string;
     heightFeet: number;
