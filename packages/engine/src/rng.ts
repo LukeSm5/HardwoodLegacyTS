@@ -4,6 +4,7 @@ export interface Rng {
     triangular(low: number, high: number, mode: number): number;
     choice<T>(items: readonly T[]): T;
     randInt(low: number, high: number): number;
+    uniform(low: number, high: number): number;
 }
 
 export function createRng(seed: number): Rng {
@@ -66,5 +67,9 @@ export function createRng(seed: number): Rng {
     function randInt(low: number, high: number): number {
         return low + Math.floor(next() * (high - low + 1));
     }
-    return { next, weighted, triangular, choice, randInt };
+
+    function uniform(low: number, high: number): number {
+        return low + next() * (high - low)
+    }
+    return { next, weighted, triangular, choice, randInt, uniform };
 }

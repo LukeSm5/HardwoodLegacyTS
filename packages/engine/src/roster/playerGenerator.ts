@@ -75,7 +75,7 @@ function calculateOverall(ratings: Record<RatingKey, number>): number {
     return Math.round(sum / values.length);
 }
 
-export function generatePlayer(rng: Rng, teamId: string | null): Player{
+export function generatePlayer(rng: Rng, teamId: string | null = null): Player{
     const archetype = generateArchetype(rng);
     const ratings = generateRatings(rng, archetype);
     const height = generateHeight(rng, archetype);
