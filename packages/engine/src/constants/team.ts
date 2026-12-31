@@ -90,6 +90,14 @@ export const CONFERENCE_PRESTIGE_MAPPINGS = {
     "Northeast Frontier Conference": "lowMajor",
     "Patriot Legacy Conference": "lowMajor",
     "America East Frontier": "lowMajor",
+    "Pacific Summit Conference": "lowMajor",
+    "Colonial Heritage Conference": "lowMajor",
+    "Missouri Heartland Conference": "lowMajor",
+    "Mountain Peaks Conference": "lowMajor",
+    "Summit Peak Conference": "lowMajor",
+    "Horizon League Legacy": "lowMajor",
+    "American Frontier Conference": "lowMajor",
+    
 } as const satisfies Record<string, PrestigeTier>
 
 export function getPrestigeTier(conference: string): readonly[number, number] {

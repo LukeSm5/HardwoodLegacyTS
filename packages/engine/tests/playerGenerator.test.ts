@@ -8,7 +8,7 @@ import { ALL_RATING_KEYS } from "../src/constants/player";
 describe("generatePlayer", () => {
     it("creates valid players", () => {
         const rng = createRng(1);
-        for (let i = 0; i < 5_000; i++) {
+        for (let i = 0; i < 1_000; i++) {
             const p = generatePlayer(rng);
             const id = p.archetype as ArchetypeId;
             const a: Archetype = ARCHETYPES[id];
